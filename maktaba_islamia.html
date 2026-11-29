@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102c22">
+<title>مكتبة إسلامية | مەکتەبەی ئیسلامی</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#102c22;--green2:#1b4434;--gold:#c7a45a;--gold2:#ead8a5;--cream:#fbf8ef;--ink:#24342c;--muted:#77796f;--line:#e9e1cf;--white:#fffdf8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Noto Sans Arabic",sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.topbar{background:#0b211a;color:#e8dfc8;text-align:center;padding:7px 12px;font-size:12px;letter-spacing:.2px}
+header{background:linear-gradient(135deg,#102c22,#1b4434);color:white;position:relative;overflow:hidden;border-bottom:3px solid var(--gold)}
+header:before,header:after{content:"✧";position:absolute;color:#c7a45a55;font-size:160px;top:-55px}header:before{right:-18px}header:after{left:-18px}
+.head-inner{max-width:1120px;margin:auto;padding:25px 22px 22px;position:relative;text-align:center}
+.brand-mark{width:58px;height:58px;margin:0 auto 8px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-size:28px;box-shadow:0 0 0 5px #c7a45a18}
+h1{font-family:"Amiri",serif;font-size:clamp(32px,7vw,51px);line-height:1.2;margin:3px 0;color:#f3e6c4}
+.subtitle{font-size:13px;color:#d5c9a9;margin:8px 0 0}
+nav{background:#16392c;border-top:1px solid #c7a45a55}
+.nav-inner{max-width:1120px;margin:auto;display:flex;gap:8px;justify-content:center;align-items:center;padding:10px 14px;flex-wrap:wrap}
+.nav-inner a,.lang-btn{color:#f4ecd9;background:transparent;border:0;padding:6px 12px;border-radius:22px;font-size:13px;cursor:pointer}
+.nav-inner a:hover,.lang-btn:hover{background:#ffffff18;color:#f1d99b}
+.lang-btn{border:1px solid #c7a45a88;margin-right:6px}
+main{max-width:1120px;margin:28px auto;padding:0 18px}
+.hero{border:1px solid var(--gold2);border-radius:24px;padding:28px 22px;background:linear-gradient(115deg,#fffdf8,#f5eedc);position:relative;overflow:hidden;box-shadow:0 12px 30px #4636170c}
+.hero:after{content:"۞";position:absolute;left:22px;top:0;font-size:120px;color:#c7a45a18}
+.eyebrow{color:#9b7937;font-size:12px;font-weight:800;letter-spacing:.5px}
+.hero h2{font-family:"Amiri",serif;color:var(--green);font-size:clamp(25px,5vw,38px);line-height:1.45;margin:7px 0}
+.hero p{color:#67685e;font-size:14px;max-width:650px;margin:0 0 18px}
+.search-wrap{display:flex;gap:8px;max-width:590px;position:relative;z-index:1}
+.search-wrap input{flex:1;min-width:0;border:1px solid #dfd3b5;border-radius:30px;background:white;padding:12px 17px;outline:none;font-size:14px}
+.search-wrap input:focus{border-color:var(--gold);box-shadow:0 0 0 3px #c7a45a22}
+.search-wrap button,.gold-btn{border:0;border-radius:28px;padding:10px 20px;background:var(--green);color:#fff4d9;cursor:pointer;font-weight:700}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:30px 2px 14px}
+.section-head h3{font-family:"Amiri",serif;font-size:25px;color:var(--green);margin:0}
+.section-head span{font-size:12px;color:var(--muted)}
+.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.cat{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px 7px;text-align:center;cursor:pointer;transition:.2s}
+.cat:hover,.cat.active{border-color:var(--gold);background:#f6efdE;transform:translateY(-2px)}
+.cat .ico{width:37px;height:37px;border-radius:50%;background:#edf1e8;color:var(--green);display:grid;place-items:center;margin:0 auto 6px;font-size:19px}
+.cat strong{display:block;font-size:13px;color:var(--green)}.cat small{font-size:10px;color:#8b8068}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.post{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.2s}
+.post:hover{transform:translateY(-3px);box-shadow:0 12px 25px #46361712}
+.post-top{height:8px;background:linear-gradient(90deg,#b58d42,#ead8a5,#b58d42)}
+.post-body{padding:17px}
+.tag{display:inline-block;background:#edf1e8;color:#42624c;border-radius:20px;padding:3px 10px;font-size:10px;font-weight:700}
+.post h4{font-family:"Amiri",serif;color:var(--green);font-size:21px;line-height:1.45;margin:10px 0 6px}
+.post p{color:#73746c;font-size:12px;margin:0 0 12px;min-height:44px}
+.post-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #eee7d9;padding-top:10px;color:#8a806c;font-size:11px}
+.read{color:#9a793c;font-weight:800}
+.empty{display:none;text-align:center;color:#777;padding:30px}
+.quote{margin:30px 0;border-radius:20px;background:var(--green);color:#f4e8c8;text-align:center;padding:24px 18px;border:1px solid var(--gold)}
+.quote .arabic{font-family:"Amiri",serif;font-size:25px;line-height:1.8}
+.quote small{color:#d6c79f}
+footer{margin-top:45px;background:#0b211a;color:#ddd2b3;text-align:center;padding:25px 15px;border-top:3px solid var(--gold);font-size:12px}
+footer strong{font-family:"Amiri",serif;font-size:21px;color:#f1dfb2}
+.notice{margin-top:8px;color:#a99d7f;font-size:10px}
+@media(max-width:760px){.categories{grid-template-columns:repeat(3,1fr)}.posts{grid-template-columns:repeat(2,1fr)}.head-inner{padding:20px 14px}.nav-inner{gap:2px}.nav-inner a{padding:5px 8px;font-size:12px}}
+@media(max-width:480px){main{padding:0 12px;margin:18px auto}.hero{padding:22px 16px;border-radius:19px}.search-wrap{flex-direction:column}.search-wrap button{width:100%}.posts{grid-template-columns:1fr}.post p{min-height:0}.section-head{margin-top:25px}.cat{padding:12px 5px}}
+</style>
+</head>
+<body>
+<div class="topbar" id="topline">مكتبة للعلم النافع والمعرفة الإسلامية</div>
+<header>
+ <div class="head-inner">
+  <div class="brand-mark">۞</div>
+  <h1 id="brand">المكتبة الإسلامية</h1>
+  <p class="subtitle" id="tagline">زادٌ للروح • نورٌ للمعرفة • أثرٌ يبقى</p>
+ </div>
+ <nav><div class="nav-inner">
+  <a href="#home" id="navhome">الرئيسية</a><a href="#categories" id="navcats">الأقسام</a><a href="#articles" id="navarticles">المقالات</a><a href="#about" id="navabout">عن المكتبة</a>
+  <button class="lang-btn" id="language">کوردی</button>
+ </div></nav>
+</header>
+<main id="home">
+ <section class="hero">
+  <div class="eyebrow" id="welcome">أهلاً بك في مكتبتك</div>
+  <h2 id="heroTitle">اقرأ، تعلّم، وازدد نوراً</h2>
+  <p id="heroText">مساحة تجمع المقالات والموضوعات الإسلامية باللغة العربية والكردية، بتصميم هادئ يقرّب المعرفة إليك.</p>
+  <div class="search-wrap"><input id="search" type="search" placeholder="ابحث عن موضوع أو كلمة..." aria-label="بحث"><button id="searchBtn">بحث</button></div>
+ </section>
+ <div class="section-head" id="categories"><div><h3 id="catTitle">تصفّح الأقسام</h3><span id="catSub">اختر القسم الذي تريد القراءة فيه</span></div></div>
+ <section class="categories" id="catGrid">
+  <button class="cat active" data-cat="all"><span class="ico">✧</span><strong data-ar="الكل" data-ku="هەموو">الكل</strong><small>All</small></button>
+  <button class="cat" data-cat="quran"><span class="ico">۞</span><strong data-ar="القرآن الكريم" data-ku="قورئانی پیرۆز">القرآن الكريم</strong><small>Qur'an</small></button>
+  <button class="cat" data-cat="hadith"><span class="ico">❖</span><strong data-ar="الحديث" data-ku="فەرموودە">الحديث</strong><small>Hadith</small></button>
+  <button class="cat" data-cat="fiqh"><span class="ico">⚖</span><strong data-ar="الفقه" data-ku="فیقه">الفقه</strong><small>Fiqh</small></button>
+  <button class="cat" data-cat="aqida"><span class="ico">☾</span><strong data-ar="العقيدة" data-ku="عەقیدە">العقيدة</strong><small>Aqidah</small></button>
+  <button class="cat" data-cat="seerah"><span class="ico">✺</span><strong data-ar="السيرة" data-ku="ژیاننامە">السيرة</strong><small>Seerah</small></button>
+ </section>
+ <div class="section-head" id="articles"><div><h3 id="articleTitle">أحدث المقالات</h3><span id="articleSub">مختارات للقراءة والتدبّر</span></div><span id="count">٦ مقالات</span></div>
+ <section class="posts" id="posts">
+  <article class="post" data-cat="quran" data-search="القرآن تدبر قورئان بیرکردنەوە"><div class="post-top"></div><div class="post-body"><span class="tag" data-ar="القرآن الكريم" data-ku="قورئانی پیرۆز">القرآن الكريم</span><h4 data-ar="فضل تدبّر القرآن الكريم" data-ku="گرنگی بیرکردنەوە لە قورئانی پیرۆز">فضل تدبّر القرآن الكريم</h4><p data-ar="وقفة قصيرة حول التأمل في معاني الآيات وأثرها في حياة المسلم." data-ku="وەستانێکی کورت لەسەر تێڕامان لە مانای ئایەتەکان و کاریگەرییان لە ژیانی موسڵماندا.">وقفة قصيرة حول التأمل في معاني الآيات وأثرها في حياة المسلم.</p><div class="post-foot"><span>✦ <span data-ar="مقالة تعليمية" data-ku="بابەتی فێرکاری">مقالة تعليمية</span></span><a class="read" href="#about" data-ar="اقرأ المزيد ←" data-ku="زیاتر بخوێنەوە ←">اقرأ المزيد ←</a></div></div></article>
+  <article class="post" data-cat="hadith" data-search="السنة الحديث فەرموودە"><div class="post-top"></div><div class="post-body"><span class="tag" data-ar="الحديث" data-ku="فەرموودە">الحديث</span><h4 data-ar="مكانة الأخلاق في الإسلام" data-ku="شوێنی ئەخلاق لە ئیسلامدا">مكانة الأخلاق في الإسلام</h4><p data-ar="كيف يسمو الخلق الحسن بعلاقة الإنسان بربه وبالناس." data-ku="چۆن ئەخلاقی جوان پەیوەندی مرۆڤ بە پەروەردگار و خەڵکەوە بەرز دەکاتەوە.">كيف يسمو الخلق الحسن بعلاقة الإنسان بربه وبالناس.</p><div class="post-foot"><span>✦ <span data-ar="تزكية" data-ku="پاککردنەوەی ڕۆح">تزكية</span></span><a class="read" href="#about" data-ar="اقرأ المزيد ←" data-ku="زیاتر بخوێنەوە ←">اقرأ المزيد ←</a></div></div></article>
+  <article class="post" data-cat="fiqh" data-search="الفقه الصلاة نوێژ"><div class="post-top"></div><div class="post-body"><span class="tag" data-ar="الفقه" data-ku="فیقه">الفقه</span><h4 data-ar="أهمية الصلاة في حياة المسلم" data-ku="گرنگی نوێژ لە ژیانی موسڵماندا">أهمية الصلاة في حياة المسلم</h4><p data-ar="مدخل تعريفي يذكّر بمكانة الصلاة ومعناها في حياة المسلم." data-ku="ناساندنێکی کورت بۆ گرنگی و مانای نوێژ لە ژیانی موسڵماندا.">مدخل تعريفي يذكّر بمكانة الصلاة ومعناها في حياة المسلم.</p><div class="post-foot"><span>✦ <span data-ar="عبادات" data-ku="عیبادەتەکان">عبادات</span></span><a class="read" href="#about" data-ar="اقرأ المزيد ←" data-ku="زیاتر بخوێنەوە ←">اقرأ المزيد ←</a></div></div></article>
+  <article class="post" data-cat="aqida" data-search="العقيدة الإيمان باوەڕ"><div class="post-top"></div><div class="post-body"><span class="tag" data-ar="العقيدة" data-ku="عەقیدە">العقيدة</span><h4 data-ar="معنى الإيمان وأثره" data-ku="مانای ئیمان و کاریگەرییەکەی">معنى الإيمان وأثره</h4><p data-ar="تعريف موجز بالإيمان وأثره في السلوك والطمأنينة." data-ku="پێناسەیەکی کورت بۆ ئیمان و کاریگەریی لە ڕەفتار و ئارامیی دەرووندا.">تعريف موجز بالإيمان وأثره في السلوك والطمأنينة.</p><div class="post-foot"><span>✦ <span data-ar="إيمان" data-ku="ئیمان">إيمان</span></span><a class="read" href="#about" data-ar="اقرأ المزيد ←" data-ku="زیاتر بخوێنەوە ←">اقرأ المزيد ←</a></div></div></article>
+  <article class="post" data-cat="seerah" data-search="السيرة النبوية پێغەمبەر"><div class="post-top"></div><div class="post-body"><span class="tag" data-ar="السيرة" data-ku="ژیاننامە">السيرة</span><h4 data-ar="من هدي النبي ﷺ في الرحمة" data-ku="لە ڕێنمایی پێغەمبەر ﷺ لە میهرەبانیدا">من هدي النبي ﷺ في الرحمة</h4><p data-ar="لمحات من الرحمة والرفق في السيرة النبوية." data-ku="چەند تیشکێک لە میهرەبانی و نەرمونیانی لە ژیاننامەی پێغەمبەردا.">لمحات من الرحمة والرفق في السيرة النبوية.</p><div class="post-foot"><span>✦ <span data-ar="السيرة النبوية" data-ku="ژیاننامەی پێغەمبەر">السيرة النبوية</span></span><a class="read" href="#about" data-ar="اقرأ المزيد ←" data-ku="زیاتر بخوێنەوە ←">اقرأ المزيد ←</a></div></div></article>
+  <article class="post" data-cat="quran" data-search="الذكر الدعاء زیکر دوعا"><div class="post-top"></div><div class="post-body"><span class="tag" data-ar="القرآن الكريم" data-ku="قورئانی پیرۆز">القرآن الكريم</span><h4 data-ar="الذكر وأثره في طمأنينة القلب" data-ku="زیکر و کاریگەریی لە ئارامیی دڵدا">الذكر وأثره في طمأنينة القلب</h4><p data-ar="تأملات في فضل الذكر وأثره في سكينة النفس." data-ku="تێڕامان لە فەزیلەتی زیکر و کاریگەریی لە ئارامیی دەرووندا.">تأملات في فضل الذكر وأثره في سكينة النفس.</p><div class="post-foot"><span>✦ <span data-ar="أذكار" data-ku="زیکرەکان">أذكار</span></span><a class="read" href="#about" data-ar="اقرأ المزيد ←" data-ku="زیاتر بخوێنەوە ←">اقرأ المزيد ←</a></div></div></article>
+ </section>
+ <div class="empty" id="empty">لا توجد نتائج مطابقة — هیچ ئەنجامێک نەدۆزرایەوە</div>
+ <section class="quote" id="about"><div class="arabic">وَقُل رَّبِّ زِدْنِي عِلْمًا</div><small>طه: ١١٤</small></section>
+</main>
+<footer><strong id="footbrand">المكتبة الإسلامية</strong><div id="foottext">منارة للعلم والمعرفة • بەشێک لە گەشتی زانین</div><div class="notice">نموذج أولي مجاني قابل للتطوير — ئەمە نموونەیەکی سەرەتاییە و دەتوانرێت پەرەی پێ بدرێت</div></footer>
+<script>
+let lang="ar",active="all";
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
+function setLang(next){lang=next;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"rtl";
+const map={ar:{top:"مكتبة للعلم النافع والمعرفة الإسلامية",brand:"المكتبة الإسلامية",tag:"زادٌ للروح • نورٌ للمعرفة • أثرٌ يبقى",home:"الرئيسية",cats:"الأقسام",articles:"المقالات",about:"عن المكتبة",welcome:"أهلاً بك في مكتبتك",hero:"اقرأ، تعلّم، وازدد نوراً",desc:"مساحة تجمع المقالات والموضوعات الإسلامية باللغة العربية والكردية، بتصميم هادئ يقرّب المعرفة إليك.",search:"ابحث عن موضوع أو كلمة...",btn:"بحث",ct:"تصفّح الأقسام",cs:"اختر القسم الذي تريد القراءة فيه",at:"أحدث المقالات",as:"مختارات للقراءة والتدبّر",foot:"منارة للعلم والمعرفة • بەشێک لە گەشتی زانین",toggle:"کوردی"},
+ku:{top:"کتێبخانەیەک بۆ زانیاریی سوودبەخش و زانستی ئیسلامی",brand:"مەکتەبەی ئیسلامی",tag:"زادەی ڕۆح • ڕووناکیی زانین • کاریگەرییەکی هەمیشەیی",home:"سەرەتا",cats:"بەشەکان",articles:"بابەتەکان",about:"دەربارەی کتێبخانە",welcome:"بەخێربێیت بۆ کتێبخانەکەت",hero:"بخوێنەوە، فێربە و ڕووناکتر ببە",desc:"شوێنێک بۆ کۆکردنەوەی بابەت و زانیارییە ئیسلامییەکان بە زمانی کوردی و عەرەبی، بە دیزاینێکی ئارام و جوان.",search:"بگەڕێ بۆ بابەتێک یان وشەیەک...",btn:"گەڕان",ct:"گەڕان بەدوای بەشەکاندا",cs:"ئەو بەشە هەڵبژێرە کە دەتەوێت بیخوێنیتەوە",at:"نوێترین بابەتەکان",as:"هەڵبژاردەیەک بۆ خوێندنەوە و بیرکردنەوە",foot:"شوێنێک بۆ زانست و زانیاریی • بەخێربێن",toggle:"العربية"}};
+let m=map[lang];$("#topline").textContent=m.top;$("#brand").textContent=m.brand;$("#tagline").textContent=m.tag;$("#navhome").textContent=m.home;$("#navcats").textContent=m.cats;$("#navarticles").textContent=m.articles;$("#navabout").textContent=m.about;$("#welcome").textContent=m.welcome;$("#heroTitle").textContent=m.hero;$("#heroText").textContent=m.desc;$("#search").placeholder=m.search;$("#searchBtn").textContent=m.btn;$("#catTitle").textContent=m.ct;$("#catSub").textContent=m.cs;$("#articleTitle").textContent=m.at;$("#articleSub").textContent=m.as;$("#footbrand").textContent=m.brand;$("#foottext").textContent=m.foot;$("#language").textContent=m.toggle;
+$$("[data-ar][data-ku]").forEach(el=>el.textContent=el.dataset[lang]);$("#search").value="";filter();
+}
+$("#language").addEventListener("click",()=>setLang(lang==="ar"?"ku":"ar"));
+function filter(){let q=$("#search").value.trim().toLowerCase(),shown=0;$$(".post").forEach(p=>{let ok=(active==="all"||p.dataset.cat===active)&&(!q||(p.innerText+" "+p.dataset.search).toLowerCase().includes(q));p.style.display=ok?"":"none";if(ok)shown++});$("#empty").style.display=shown?"none":"block";$("#count").textContent=lang==="ar"?shown+" مقالات":shown+" بابەت";}
+$$(".cat").forEach(b=>b.addEventListener("click",()=>{$$(".cat").forEach(x=>x.classList.remove("active"));b.classList.add("active");active=b.dataset.cat;filter()}));
+$("#searchBtn").addEventListener("click",filter);$("#search").addEventListener("input",filter);
+</script>
+</body></html>
